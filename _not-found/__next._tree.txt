@@ -1,4 +1,4 @@
-:HL["/Classly-preview/_next/static/css/e173c62ae0a5a98b.css","style"]
+:HL["/Classly-preview/_next/static/css/be6309e09c53c849.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"dV2pqTMhqaGqa7Q4CvPMO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"huzG-NJIp-nXrGg_M-oTW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
